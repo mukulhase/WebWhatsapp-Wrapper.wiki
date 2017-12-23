@@ -9,3 +9,6 @@ This library exposes a few different classes:
 - Message
   - Message
   - MediaMessage
+  - MMSMessage
+  - VCardMessage
+- MessageGroup
