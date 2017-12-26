@@ -11,4 +11,5 @@ This library exposes a few different classes:
   - MediaMessage
   - MMSMessage
   - VCardMessage
+  - NotificationMessage
 - MessageGroup
